@@ -27,9 +27,23 @@ img,video{display:block;max-width:100%}
 .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:56px 0 8px;border:1.5px solid var(--ink)}
 .toc a{color:inherit;text-decoration:none;padding:14px 16px;border-right:1.5px dashed var(--ink);display:flex;flex-direction:column;gap:2px}
 .toc a:last-child{border-right:0}
+.toc img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;margin:0 0 12px;border:1px solid var(--ink)}
 .toc b{font:400 24px/1 MaruBuri;color:var(--red)}
 .toc span{font-size:13px;color:var(--soft)}
-@media (max-width:520px){.toc a{border-right:0;border-bottom:1.5px dashed var(--ink)}.toc a:last-child{border-bottom:0}}
+.pick{margin:28px 0 8px}
+.pick .pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));column-gap:24px;border-top:1.5px solid var(--ink)}
+.pick a{color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:12px;padding:12px 2px;border-bottom:1px solid var(--line);font-size:18px}
+.pick a span{font-size:13px;color:var(--red);flex:none;width:3.6em}
+.daytoc{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}
+.daytoc a{color:var(--soft);text-decoration:none;border-bottom:1px solid var(--line)}
+.djump{display:flex;margin-left:auto;font-size:14px;border:1.5px solid var(--ink)}
+.djump a{color:var(--ink);text-decoration:none;padding:3px 10px;border-right:1px solid var(--ink)}
+.djump a:last-child{border-right:0}
+.djump a.on{background:var(--ink);color:var(--paper)}
+.stop.big{flex-wrap:wrap;font-size:34px;margin-top:80px;padding:18px 0 14px;border-top:3px solid var(--red);border-bottom:1px solid var(--red)}
+.stop.big::before{display:none}
+.stop .flag{flex-basis:100%;font:700 13px/1 MaruBuri;letter-spacing:.14em;color:var(--red)}
+@media (max-width:520px){.toc a{border-right:0;border-bottom:1.5px dashed var(--ink)}.toc a:last-child,.toc a:nth-last-child(2):nth-child(odd){border-bottom:0}}
 
 /* 서문 */
 .preface{padding:64px 0 24px}
@@ -82,20 +96,21 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 .end{text-align:center;padding:90px 0 120px;font:400 26px/1.4 MaruBuri;color:var(--red)}
 .end small{display:block;font:400 14px/1.8 MaruBuri;color:var(--soft);margin-top:10px}
 </style>
-</head><body>
+</head><body id="top">
 <header class="cover" style="background-image:url('사진/p005.jpg')"><div class="in">
   <span class="tag">TAIPEI · 2026.10.01 – 10.04</span>
   <h1>문여사와 함께 떠난 걸어서 세계 속으로</h1>
   <p>문여사 환갑 기념 가족여행 · 타이베이 3박 4일</p>
 </div></header>
 <main class="wrap">
-<nav class="toc"><a href="#day1"><b>1일차</b><span>10월 1일 목요일</span></a><a href="#day2"><b>2일차</b><span>10월 2일 금요일</span></a><a href="#day3"><b>3일차</b><span>10월 3일 토요일</span></a><a href="#day4"><b>4일차</b><span>10월 4일 일요일</span></a></nav>
+<nav class="toc"><a href="#day1"><img src="사진/p007.jpg" alt="" loading="lazy"><b>1일차</b><span>10월 1일 목요일</span></a><a href="#day2"><img src="사진/p061.jpg" alt="" loading="lazy"><b>2일차</b><span>10월 2일 금요일</span></a><a href="#day3"><img src="사진/p018.jpg" alt="" loading="lazy"><b>3일차</b><span>10월 3일 토요일</span></a><a href="#day4"><img src="영상/v105.jpg" alt="" loading="lazy"><b>4일차</b><span>10월 4일 일요일</span></a></nav>
+<div class="pick"><p class="kick">다시 보고 싶은 장면</p><div class="pl"><a href="#d2s3"><span>2일차</span>서프라이즈 파티</a><a href="#d2s4"><span>2일차</span>편지 낭독회</a><a href="#d3s6"><span>3일차</span>지우펀</a><a href="#d4s5"><span>4일차</span>이별</a></div></div>
 <section class="preface" id="letter"><p class="kick">서문</p><h2>부모님께</h2>
 <p class="todo">편지 초안 — 스루님 말로 고쳐 주세요</p>
 <div class="letter"><p>사랑하는 어머니께.</p><p>어머니, 환갑 여행 어떠셨어요? 어머니 아버지는 부산에서, 누나랑 저는 인천에서 따로 떠나서 타이베이에서 만났던 거, 지금 생각해도 웃기지 않아요? 꼭 007 작전 같았잖아요.</p><p>어머니는 가족 밴드에 사진 올리시고, 지난 여행 다시 꺼내 보시는 거 좋아하시잖아요. 그래서 그때 찍은 영상이랑 사진, 하나도 안 자르고 여기에 다 넣었어요. 그 사이사이에 제가 하고 싶었던 말들을 편지로 끼워 넣었고요.</p><p>보시다가 웃기면 웃으시고, 기억 안 나는 장면 나오면 &quot;그랬나?&quot; 하시면서 천천히 넘겨 보세요.</p></div>
 </section>
-<section class="day" id="day1"><header class="dayhead"><span class="dno">1일차</span><span class="ddate">10월 1일 목요일</span><span class="droute">인천 · 부산 → 타이베이</span></header>
-<h3 class="stop">1) 인천공항</h3>
+<section class="day" id="day1"><header class="dayhead"><span class="dno">1일차</span><span class="ddate">10월 1일 목요일</span><span class="droute">인천 · 부산 → 타이베이</span><nav class="djump"><a href="#day1" class=on>1</a><a href="#day2">2</a><a href="#day3">3</a><a href="#day4">4</a><a href="#top">처음</a></nav></header><ol class="daytoc"><li><a href="#d1s1">1) 인천공항</a></li><li><a href="#d1s2">2) 타이페이 공항</a></li><li><a href="#d1s3">3) 호텔 이동</a></li><li><a href="#d1s4">4) 저녁, 시먼딩 — 진천미</a></li><li><a href="#d1s5">5) 시먼딩 — 싱푸탕</a></li><li><a href="#d1s6">6) 시먼딩 — 버스킹</a></li><li><a href="#d1s7">7) 타이베이 101</a></li><li><a href="#d1s8">8) 야식</a></li></ol>
+<h3 class="stop" id="d1s1">1) 인천공항</h3>
 <div class="letter"><p>어머니, 저랑 누나는 인천공항에서부터 시끄러웠어요. 커플 캐리어 끌고 &quot;여행 1일차, 인천국제공항 도착!&quot; 하고 억지로 텐션을 올렸더니 누나가 저보고 유튜브 관종 같대요. 그래서 저도 누나한테 호빵맨 같다고 해 줬죠. 어머니가 보셨으면 둘 다 똑같다고 하셨을 거예요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v012.jpg" style="aspect-ratio:1280/720"><source src="영상/v012.mp4" type="video/mp4"></video><figcaption><span>인천공항 1</span><span class="len">0:51</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v013.jpg" style="aspect-ratio:1280/720"><source src="영상/v013.mp4" type="video/mp4"></video><figcaption><span>인천공항 2</span><span class="len">0:34</span></figcaption></figure>
@@ -107,12 +122,12 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 <figure class="clip tall"><video controls playsinline preload="none" poster="영상/v018.jpg" style="aspect-ratio:720/1280"><source src="영상/v018.mp4" type="video/mp4"></video><figcaption><span>인천공항 7</span><span class="len">0:17</span></figcaption></figure>
 <figure class="clip tall"><video controls playsinline preload="none" poster="영상/v019.jpg" style="aspect-ratio:720/1280"><source src="영상/v019.mp4" type="video/mp4"></video><figcaption><span>인천공항 8</span><span class="len">0:20</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v020.jpg" style="aspect-ratio:1280/720"><source src="영상/v020.mp4" type="video/mp4"></video><figcaption><span>인천공항 9</span><span class="len">0:10</span></figcaption></figure>
-<h3 class="stop">2) 타이페이 공항</h3>
+<h3 class="stop" id="d1s2">2) 타이페이 공항</h3>
 <div class="letter"><p>타이베이 공항에서 어머니 아버지 만났을 때 기억나세요? 저 그때 어머니 머리 보고 깜짝 놀랐잖아요. 완전히 새로운 스타일이라서요. 진짜 이뻤어요, 어머니.</p><p>근데 아버지는 만나자마자 &quot;여행 다 했다, 이제 한국 다시 가면 되겠다&quot; 하셨죠. 아버지다운 첫마디였어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v021.jpg" style="aspect-ratio:1280/720"><source src="영상/v021.mp4" type="video/mp4"></video><figcaption><span>타이페이 공항 1</span><span class="len">0:11</span></figcaption></figure>
 <figure class="clip tall"><video controls playsinline preload="none" poster="영상/v022.jpg" style="aspect-ratio:720/1280"><source src="영상/v022.mp4" type="video/mp4"></video><figcaption><span>타이페이 공항 2</span><span class="len">0:15</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v023.jpg" style="aspect-ratio:1280/720"><source src="영상/v023.mp4" type="video/mp4"></video><figcaption><span>타이페이 공항 3</span><span class="len">1:08</span></figcaption></figure>
-<h3 class="stop">3) 호텔 이동</h3>
+<h3 class="stop" id="d1s3">3) 호텔 이동</h3>
 <p class="info"><b>여기는</b>숙소는 팔레드쉰 호텔. 공항에서 지하철을 타고 시내로 들어갔다.</p>
 <div class="letter"><p>호텔 가는 길, 생각나세요? 공항 나와서 지하철 교통카드 끊을 때부터 우리 애먹었잖아요. 10월인데도 어찌나 후텁지근하던지, 캐리어 끌고 땀 뻘뻘 흘리면서 갔죠.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v024.jpg" style="aspect-ratio:1280/720"><source src="영상/v024.mp4" type="video/mp4"></video><figcaption><span>호텔 가는 길 1</span><span class="len">0:21</span></figcaption></figure>
@@ -123,42 +138,42 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v029.jpg" style="aspect-ratio:1280/720"><source src="영상/v029.mp4" type="video/mp4"></video><figcaption><span>호텔 가는 길 6</span><span class="len">0:26</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v030.jpg" style="aspect-ratio:1280/720"><source src="영상/v030.mp4" type="video/mp4"></video><figcaption><span>호텔 가는 길 7</span><span class="len">0:13</span></figcaption></figure>
 <figure class="clip tall"><video controls playsinline preload="none" poster="영상/v031.jpg" style="aspect-ratio:720/1280"><source src="영상/v031.mp4" type="video/mp4"></video><figcaption><span>호텔 가는 길 8</span><span class="len">0:17</span></figcaption></figure>
-<h3 class="stop">4) 저녁, 시먼딩 — 진천미</h3>
+<h3 class="stop" id="d1s4">4) 저녁, 시먼딩 — 진천미</h3>
 <p class="info"><b>여기는</b>시먼딩은 &#x27;타이베이의 명동&#x27;이라 불리는 번화가. 밤늦게까지 사람과 가게로 북적인다.</p>
 <div class="letter"><p>첫날 저녁 먹은 &#x27;진천미&#x27; 기억나세요? 저는 향신료 때문에 어머니 아버지 입에 안 맞으면 어쩌나 걱정 많이 했거든요. 근데 하나도 안 자극적이고 우리 입맛에 딱이었잖아요. 아버지께 어떠셨냐고 여쭤보니까 &quot;아주 맛있었어요&quot; 하셨던 거, 그 말에 저 속으로 엄청 안심했어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v002.jpg" style="aspect-ratio:1280/720"><source src="영상/v002.mp4" type="video/mp4"></video><figcaption><span>진천미</span><span class="len">0:21</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v007.jpg" style="aspect-ratio:1280/720"><source src="영상/v007.mp4" type="video/mp4"></video><figcaption><span>저녁 후기</span><span class="len">0:30</span></figcaption></figure>
-<h3 class="stop">5) 시먼딩 — 싱푸탕</h3>
+<h3 class="stop" id="d1s5">5) 시먼딩 — 싱푸탕</h3>
 <p class="info"><b>여기는</b>싱푸탕은 흑당을 불에 직접 졸여 만드는 흑당 버블티로 유명한 가게.</p>
 <div class="letter"><p>후식으로 마신 흑당 버블티는요? 한 모금 마시자마자 &quot;하나도 안 시원해!&quot; 하셨잖아요. 펄이 따뜻해서 그런 건데, 그게 원래 그 맛이래요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v003.jpg" style="aspect-ratio:1280/720"><source src="영상/v003.mp4" type="video/mp4"></video><figcaption><span>싱푸탕 1</span><span class="len">0:16</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v004.jpg" style="aspect-ratio:1280/720"><source src="영상/v004.mp4" type="video/mp4"></video><figcaption><span>싱푸탕 2</span><span class="len">0:37</span></figcaption></figure>
-<h3 class="stop">6) 시먼딩 — 버스킹</h3>
+<h3 class="stop" id="d1s6">6) 시먼딩 — 버스킹</h3>
 <div class="letter"><p>어머니, 그날 밤 시먼딩에서 버스킹 보던 거 기억나세요? 저 그때 제 또래쯤 돼 보이는 그 공연자한테 진짜 크게 감동받았어요. 공연 끝나고 혼자 찾아가서 당신을 존경한다고, 사진 같이 찍고 싶다고 말했던 거, 어머니는 모르셨죠?</p><p>그날 호텔 돌아오는 길에 이 글을 썼어요. 어머니 아버지께 꼭 보여 드리고 싶었어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v005.jpg" style="aspect-ratio:1280/720"><source src="영상/seq_v005.mp4" type="video/mp4"></video><figcaption><span>시먼딩 버스킹</span><span class="len">4:00</span></figcaption></figure>
-<h3 class="stop">7) 타이베이 101</h3>
+<h3 class="stop" id="d1s7">7) 타이베이 101</h3>
 <p class="info"><b>여기는</b>타이베이 101은 높이 508m, 2004년에 문을 연 타이베이의 상징. 한때 세계에서 가장 높은 빌딩이었다.</p>
 <div class="letter"><p>그리고 101! 어머니, 이 책 맨 앞 사진 보셨죠? 그게 그날 101에서 찍은 거예요. 일본인 친구들이 우리 가족사진 찍어 줬던 거 기억나세요? 넷이 다 같이 나온 사진, 이번 여행에서 제일 아끼는 사진이에요.</p></div>
 <figure class="clip tall"><video controls playsinline preload="none" poster="영상/v008.jpg" style="aspect-ratio:720/1280"><source src="영상/v008.mp4" type="video/mp4"></video><figcaption><span>타이베이 101 1</span><span class="len">0:11</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v009.jpg" style="aspect-ratio:1280/720"><source src="영상/v009.mp4" type="video/mp4"></video><figcaption><span>타이베이 101 2</span><span class="len">0:59</span></figcaption></figure>
 <figure class="flip" data-n="6"><img src="사진/p010.jpg" alt="" loading="lazy" class=on><img src="사진/p006.jpg" alt="" loading="lazy"><img src="사진/p007.jpg" alt="" loading="lazy"><img src="사진/p008.jpg" alt="" loading="lazy"><img src="사진/p009.jpg" alt="" loading="lazy"><img src="사진/p005.jpg" alt="" loading="lazy"><figcaption><span class="cnt">1 / 6</span><span>사진 6장</span></figcaption></figure>
-<h3 class="stop">8) 야식</h3>
+<h3 class="stop" id="d1s8">8) 야식</h3>
 <div class="letter"><p>첫날 밤에 누나랑 야식 사 왔던 거 생각나세요? 메뉴 세 개에 4,400원짜리 혜자 식당을 찾았다고 제가 엄청 신났었잖아요. 편의점에서 맥주까지 사 들고 와서 다 같이 먹은 그 밤, 저 그때 진짜 대만이 너무 좋았어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v010.jpg" style="aspect-ratio:1280/720"><source src="영상/v010.mp4" type="video/mp4"></video><figcaption><span>야식 1</span><span class="len">0:26</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v011.jpg" style="aspect-ratio:1280/720"><source src="영상/v011.mp4" type="video/mp4"></video><figcaption><span>야식 2</span><span class="len">0:25</span></figcaption></figure>
 <figure class="flip" data-n="2"><img src="사진/p002.jpg" alt="" loading="lazy" class=on><img src="사진/p003.jpg" alt="" loading="lazy"><figcaption><span class="cnt">1 / 2</span><span>사진 2장</span></figcaption></figure>
 </section>
-<section class="day" id="day2"><header class="dayhead"><span class="dno">2일차</span><span class="ddate">10월 2일 금요일</span><span class="droute">문여사 환갑날</span></header>
-<h3 class="stop">1) 아침 소동</h3>
+<section class="day" id="day2"><header class="dayhead"><span class="dno">2일차</span><span class="ddate">10월 2일 금요일</span><span class="droute">문여사 환갑날</span><nav class="djump"><a href="#day1">1</a><a href="#day2" class=on>2</a><a href="#day3">3</a><a href="#day4">4</a><a href="#top">처음</a></nav></header><ol class="daytoc"><li><a href="#d2s1">1) 아침 소동</a></li><li><a href="#d2s2">2) 조식</a></li><li><a href="#d2s3">3) 서프라이즈 파티</a></li><li><a href="#d2s4">4) 편지 낭독회</a></li><li><a href="#d2s5">5) 중정 기념관</a></li><li><a href="#d2s6">6) 스타벅스</a></li><li><a href="#d2s7">7) 야시장</a></li><li><a href="#d2s8">8) 야식</a></li></ol>
+<h3 class="stop" id="d2s1">1) 아침 소동</h3>
 <div class="letter"><p>어머니, 환갑날 아침 기억나세요? 어머니는 일찍 조식 먹으러 가자고 부랴부랴 움직이시고, 아버지는 침대에 누워 계시고요. 두 분 다 서로 때문에 한숨도 못 잤다고 하셨잖아요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v040.jpg" style="aspect-ratio:1280/720"><source src="영상/v040.mp4" type="video/mp4"></video><figcaption><span>아침 소동 1</span><span class="len">2:10</span></figcaption></figure>
 <div class="letter"><p>그리고 그 사건이요. ㅋㅋㅋ 방 화장실 불편하다고 호텔 화장실 쓰신다고 나가셨잖아요. 근데 1층에 잘못 내리셔서, 홀 직원한테 몸짓 발짓으로 화장실을 물어보시다가 저한테 헬프 치셨죠. 가 보니까 장애인 엘리베이터 표시를 화장실 표시로 아시고 여기 들어가야 된다고 안절부절못하고 계셨어요. 어머니, 그거 대만에서 국제 망신이었어요. 근데 그 모습이 너무 귀여웠어요.</p></div>
 <figure class="clip tall"><video controls playsinline preload="none" poster="영상/v039.jpg" style="aspect-ratio:720/1280"><source src="영상/v039.mp4" type="video/mp4"></video><figcaption><span>아침 소동 2</span><span class="len">0:38</span></figcaption></figure>
-<h3 class="stop">2) 조식</h3>
+<h3 class="stop" id="d2s2">2) 조식</h3>
 <div class="letter"><p>그 난리를 치고 먹은 조식이라 더 맛있었죠? &quot;아부지, 맛있게 드세요.&quot;</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v052.jpg" style="aspect-ratio:1280/720"><source src="영상/v052.mp4" type="video/mp4"></video><figcaption><span>조식 1</span><span class="len">0:22</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v053.jpg" style="aspect-ratio:1280/720"><source src="영상/v053.mp4" type="video/mp4"></video><figcaption><span>조식 2</span><span class="len">0:16</span></figcaption></figure>
-<h3 class="stop">3) 서프라이즈 파티</h3>
+<h3 class="stop big" id="d2s3"><span class="flag">10월 2일 금요일 · 문여사 환갑날</span>3) 서프라이즈 파티</h3>
 <div class="letter"><p>어머니, 이제야 말씀드리는데요. 그 조식 시간이 사실 작전 시간이었어요. 아버지가 어머니 붙잡고 계시는 동안 누나랑 저는 방에서 파티 준비하고 있었거든요. 현수막 보셨죠? &quot;세상에서 제일 사랑하는 우리 어머니, 문미정 여사의 환갑을 축하드립니다.&quot;</p><p>작전은요, 선물 하나 먼저 드리고 어머니가 방심하셨을 때 하나 더 드리는 거였어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v032.jpg" style="aspect-ratio:1280/720"><source src="영상/v032.mp4" type="video/mp4"></video><figcaption><span>서프라이즈 1</span><span class="len">1:22</span></figcaption></figure>
 <div class="letter"><p>근데 아버지가요. 어머니 모시고 카페까지 가셨다가 말씀을 잘못하셔서 그만 이실직고를 해 버리셨잖아요. ㅋㅋ 그래서 저희가 &quot;지금 망했나요, 안 망했나요?&quot; 하고 &quot;좀 망한 느낌이에요&quot; 했던 거예요.</p><p>케이크 초도요, 빵집에 초가 없어서 &quot;fire, fire, candle, candle&quot; 해 가며 겨우 받아 온 거예요. 숫자 06 보셨죠? 어머니, 여섯 살처럼 건강하게 지내시라는 뜻이에요.</p></div>
@@ -166,12 +181,12 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 <div class="letter"><p>그리고 두 번째 선물, 돈 목도리! 어머니 그거 목에 두르고 침대에 드러누워서 웃으시던 모습, 저 아마 평생 못 잊을 거예요.</p></div>
 <figure class="flip" data-n="22"><img src="사진/p081.jpg" alt="" loading="lazy" class=on><img src="사진/p073.jpg" alt="" loading="lazy"><img src="사진/p074.jpg" alt="" loading="lazy"><img src="사진/p075.jpg" alt="" loading="lazy"><img src="사진/p076.jpg" alt="" loading="lazy"><img src="사진/p077.jpg" alt="" loading="lazy"><img src="사진/p078.jpg" alt="" loading="lazy"><img src="사진/p079.jpg" alt="" loading="lazy"><img src="사진/p080.jpg" alt="" loading="lazy"><img src="사진/p065.jpg" alt="" loading="lazy"><img src="사진/p066.jpg" alt="" loading="lazy"><img src="사진/p067.jpg" alt="" loading="lazy"><img src="사진/p068.jpg" alt="" loading="lazy"><img src="사진/p069.jpg" alt="" loading="lazy"><img src="사진/p070.jpg" alt="" loading="lazy"><img src="사진/p071.jpg" alt="" loading="lazy"><img src="사진/p072.jpg" alt="" loading="lazy"><img src="사진/p059.jpg" alt="" loading="lazy"><img src="사진/p047.jpg" alt="" loading="lazy"><img src="사진/p049.jpg" alt="" loading="lazy"><img src="사진/p051.jpg" alt="" loading="lazy"><img src="사진/p053.jpg" alt="" loading="lazy"><figcaption><span class="cnt">1 / 22</span><span>사진 22장</span></figcaption></figure>
 <figure class="flip" data-n="5"><img src="사진/p064.jpg" alt="" loading="lazy" class=on><img src="사진/p060.jpg" alt="" loading="lazy"><img src="사진/p061.jpg" alt="" loading="lazy"><img src="사진/p062.jpg" alt="" loading="lazy"><img src="사진/p063.jpg" alt="" loading="lazy"><figcaption><span class="cnt">1 / 5</span><span>사진 5장</span></figcaption></figure>
-<h3 class="stop">4) 편지 낭독회</h3>
+<h3 class="stop" id="d2s4">4) 편지 낭독회</h3>
 <div class="letter"><p>근데 어머니, 선물보다 편지 낭독회를 먼저 해서 처음에 살짝 삐지셨던 거 저 다 봤어요.</p><p>아버지 편지 기억나세요? &quot;지난 세월 동안 가정을 지키고…&quot; 하고 시작하자마자 &quot;처음엔 사랑하는 여보라든지 있어야지!&quot; 소리가 나와서 다 같이 웃었잖아요. 그래도 아버지 끝까지 읽으셨어요. &quot;부족한 남편이지만 더 아껴 주고 든든하게 지킬게요. 사랑합니다. 남편이.&quot; 어머니, 그거 아버지 진심이었어요.</p><p>제 편지는요… 영상이 중간에 끊겼어요. 그래서 여기 이 책으로 대신할게요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v034.jpg" style="aspect-ratio:1280/720"><source src="영상/v034_자막.mp4" type="video/mp4"></video><figcaption><span>편지 낭독회 (자막)</span><span class="len">3:27</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v059.jpg" style="aspect-ratio:1280/720"><source src="영상/v059.mp4" type="video/mp4"></video><figcaption><span>그 다음 1</span><span class="len">0:12</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v058.jpg" style="aspect-ratio:1280/720"><source src="영상/v058.mp4" type="video/mp4"></video><figcaption><span>그 다음 2</span><span class="len">0:09</span></figcaption></figure>
-<h3 class="stop">5) 중정 기념관</h3>
+<h3 class="stop" id="d2s5">5) 중정 기념관</h3>
 <p class="info"><b>여기는</b>중정기념관은 대만 초대 총통 장제스(장중정)를 기리는 기념관. 1980년에 문을 열었고, 앞에 커다란 광장이 펼쳐져 있다.</p>
 <div class="letter"><p>중정기념관 광장, 진짜 넓었죠? 저는 그 크기에 한 번 놀라고, 뜨거운 햇볕에 또 한 번 놀랐어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v056.jpg" style="aspect-ratio:1280/720"><source src="영상/v056.mp4" type="video/mp4"></video><figcaption><span>중정 기념관 1</span><span class="len">0:32</span></figcaption></figure>
@@ -179,11 +194,11 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 <div class="letter"><p>거기서 아버지가 베이징 궁궐은 이것보다 훨씬 커서 걸어서 하루가 걸린다고 하셨잖아요. 그 얘기에 누나가 옛날에 아버지가 베이징 다녀오시면서 주전자 사 오셨던 걸 떠올렸어요. 이불 속에 누워 있는데 아버지가 들어오셔서, 그걸로 한참 갖고 놀았대요. 어머니도 기억나세요?</p><p>그리고 아버지 인터뷰요. 남은 여생 어머니랑 어떻게 보내고 싶으시냐고 여쭸더니, 한참 뜸 들이시다가 금오도나 개도 같은 섬에 가서 커피숍 하나 하면서 유유자적 살고 싶다고 하셨잖아요. 낚싯대 하나 사서, 그동안 못 읽은 책도 읽으시면서요. 어머니랑은 정반대시라고 다 같이 웃었지만, 저는 그 말이 오래 남았어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v055.jpg" style="aspect-ratio:1280/720"><source src="영상/v055_자막.mp4" type="video/mp4"></video><figcaption><span>중정 기념관 3 · 아버지 인터뷰</span><span class="len">2:42</span></figcaption></figure>
 <figure class="flip" data-n="1"><img src="사진/p082.jpg" alt="" loading="lazy" class=on><figcaption><span class="cnt">1 / 1</span><span>사진 1장</span></figcaption></figure>
-<h3 class="stop">6) 스타벅스</h3>
+<h3 class="stop" id="d2s6">6) 스타벅스</h3>
 <div class="letter"><p>스타벅스 가던 길에 어머니가 하셨던 말씀 기억나세요? 제가 돈 목도리 받으신 기분이 어떠냐고 여쭤보니까 &quot;좀 새로워요&quot; 하셨잖아요. 그리고 아버지께서는 &quot;여보, 그래도 대출 받지 않았지요?&quot; ㅋㅋ 그 한마디에 다 같이 빵 터졌죠.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v038.jpg" style="aspect-ratio:1280/720"><source src="영상/v038.mp4" type="video/mp4"></video><figcaption><span>스타벅스 가는 길</span><span class="len">1:21</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v037.jpg" style="aspect-ratio:1280/720"><source src="영상/v037.mp4" type="video/mp4"></video><figcaption><span>스타벅스</span><span class="len">0:39</span></figcaption></figure>
-<h3 class="stop">7) 야시장</h3>
+<h3 class="stop" id="d2s7">7) 야시장</h3>
 <p class="info"><b>여기는</b>타이베이의 밤은 야시장. 먹거리 노점과 과일 가게, 게임 가게가 골목을 가득 메운다.</p>
 <div class="letter"><p>야시장 가기 전에 컨디션 몇 점이냐고 여쭸을 때, 어머니 아버지 둘 다 &quot;최상!&quot; 하셨던 거 기억나세요? 환갑날 밤이라 그런지 두 분 다 쌩쌩하셨어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v047.jpg" style="aspect-ratio:1280/720"><source src="영상/v047.mp4" type="video/mp4"></video><figcaption><span>야시장 1</span><span class="len">0:36</span></figcaption></figure>
@@ -199,24 +214,24 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v045.jpg" style="aspect-ratio:1280/720"><source src="영상/v045.mp4" type="video/mp4"></video><figcaption><span>야시장 8</span><span class="len">0:15</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v046.jpg" style="aspect-ratio:1280/720"><source src="영상/v046.mp4" type="video/mp4"></video><figcaption><span>야시장 9</span><span class="len">0:16</span></figcaption></figure>
 <figure class="flip" data-n="1"><img src="사진/p001.jpg" alt="" loading="lazy" class=on><figcaption><span class="cnt">1 / 1</span><span>사진 1장</span></figcaption></figure>
-<h3 class="stop">8) 야식</h3>
+<h3 class="stop" id="d2s8">8) 야식</h3>
 <div class="letter"><p>그렇게 먹고 호텔 와서 또 야식 먹은 건 기억나세요? &quot;최고입니까?&quot; &quot;최곱니다!&quot; 벌써 다 드셨냐고 하니까 하나 더 드신다고 하셨잖아요. 어머니, 그날 진짜 행복해 보이셨어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v051.jpg" style="aspect-ratio:1280/720"><source src="영상/v051.mp4" type="video/mp4"></video><figcaption><span>호텔 야식</span><span class="len">0:25</span></figcaption></figure>
 </section>
-<section class="day" id="day3"><header class="dayhead"><span class="dno">3일차</span><span class="ddate">10월 3일 토요일</span><span class="droute">예류 · 스펀 · 지우펀</span></header>
-<h3 class="stop">0) 러닝</h3>
+<section class="day" id="day3"><header class="dayhead"><span class="dno">3일차</span><span class="ddate">10월 3일 토요일</span><span class="droute">예류 · 스펀 · 지우펀</span><nav class="djump"><a href="#day1">1</a><a href="#day2">2</a><a href="#day3" class=on>3</a><a href="#day4">4</a><a href="#top">처음</a></nav></header><ol class="daytoc"><li><a href="#d3s1">0) 러닝</a></li><li><a href="#d3s2">1) 호텔 앞</a></li><li><a href="#d3s3">2) 렌트카</a></li><li><a href="#d3s4">3) 예류지질공원</a></li><li><a href="#d3s5">4) 스펀</a></li><li><a href="#d3s6">5) 지우펀</a></li><li><a href="#d3s7">6) 까르푸</a></li><li><a href="#d3s8">7) 중고차 반납</a></li><li><a href="#d3s9">8) 삼겹살 무한리필</a></li></ol>
+<h3 class="stop" id="d3s1">0) 러닝</h3>
 <div class="letter"><p>셋째 날 아침에 누나랑 저는 러닝하고 왔어요.</p></div>
 <figure class="clip tall"><video controls playsinline preload="none" poster="영상/v067.jpg" style="aspect-ratio:720/1280"><source src="영상/v067.mp4" type="video/mp4"></video><figcaption><span>러닝 1</span><span class="len">0:22</span></figcaption></figure>
 <figure class="clip tall"><video controls playsinline preload="none" poster="영상/v065.jpg" style="aspect-ratio:720/1280"><source src="영상/v065.mp4" type="video/mp4"></video><figcaption><span>러닝 2</span><span class="len">0:13</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v066.jpg" style="aspect-ratio:1280/720"><source src="영상/v066.mp4" type="video/mp4"></video><figcaption><span>러닝 3</span><span class="len">0:26</span></figcaption></figure>
-<h3 class="stop">1) 호텔 앞</h3>
+<h3 class="stop" id="d3s2">1) 호텔 앞</h3>
 <div class="letter"><p>그날은 차 빌려서 타이베이 밖으로 나갔죠.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v098.jpg" style="aspect-ratio:1280/720"><source src="영상/v098.mp4" type="video/mp4"></video><figcaption><span>호텔 앞</span><span class="len">0:36</span></figcaption></figure>
-<h3 class="stop">2) 렌트카</h3>
+<h3 class="stop" id="d3s3">2) 렌트카</h3>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v070.jpg" style="aspect-ratio:1280/720"><source src="영상/v070.mp4" type="video/mp4"></video><figcaption><span>렌트카 1</span><span class="len">2:56</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v068.jpg" style="aspect-ratio:1280/720"><source src="영상/v068.mp4" type="video/mp4"></video><figcaption><span>렌트카 2</span><span class="len">0:31</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v069.jpg" style="aspect-ratio:1280/720"><source src="영상/v069.mp4" type="video/mp4"></video><figcaption><span>렌트카 3</span><span class="len">0:30</span></figcaption></figure>
-<h3 class="stop">3) 예류지질공원</h3>
+<h3 class="stop" id="d3s4">3) 예류지질공원</h3>
 <p class="info"><b>여기는</b>예류지질공원은 바닷바람과 파도가 깎아 만든 기암괴석 해안. &#x27;여왕머리 바위&#x27;로 유명하다.</p>
 <div class="letter"><p>예류 기억나세요? 바위들 사이 걷다가 단체 관광객 틈에 섞여서, 하마터면 그 투어 팀이랑 같이 다닐 뻔했잖아요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v082.jpg" style="aspect-ratio:1280/720"><source src="영상/v082.mp4" type="video/mp4"></video><figcaption><span>예류 1</span><span class="len">0:15</span></figcaption></figure>
@@ -231,7 +246,7 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v090.jpg" style="aspect-ratio:1280/720"><source src="영상/v090.mp4" type="video/mp4"></video><figcaption><span>예류 9</span><span class="len">0:35</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v083.jpg" style="aspect-ratio:1280/720"><source src="영상/v083.mp4" type="video/mp4"></video><figcaption><span>예류 10</span><span class="len">0:17</span></figcaption></figure>
 <figure class="flip" data-n="12"><img src="사진/p030.jpg" alt="" loading="lazy" class=on><img src="사진/p022.jpg" alt="" loading="lazy"><img src="사진/p023.jpg" alt="" loading="lazy"><img src="사진/p024.jpg" alt="" loading="lazy"><img src="사진/p025.jpg" alt="" loading="lazy"><img src="사진/p026.jpg" alt="" loading="lazy"><img src="사진/p027.jpg" alt="" loading="lazy"><img src="사진/p028.jpg" alt="" loading="lazy"><img src="사진/p029.jpg" alt="" loading="lazy"><img src="사진/p019.jpg" alt="" loading="lazy"><img src="사진/p020.jpg" alt="" loading="lazy"><img src="사진/p021.jpg" alt="" loading="lazy"><figcaption><span class="cnt">1 / 12</span><span>사진 12장</span></figcaption></figure>
-<h3 class="stop">4) 스펀</h3>
+<h3 class="stop" id="d3s5">4) 스펀</h3>
 <p class="info"><b>여기는</b>스펀은 기찻길 옆 작은 마을. 커다란 천등에 소원을 적어 하늘로 날려 보내는 곳이다.</p>
 <div class="letter"><p>스펀 가는 길에 들른 도시락집 생각나세요? 메뉴 하나하나 번역해 가면서 겨우 시켰는데… 솔직히 그렇게 맛있진 않았죠? ㅎㅎ</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v076.jpg" style="aspect-ratio:1280/720"><source src="영상/v076.mp4" type="video/mp4"></video><figcaption><span>스펀 1</span><span class="len">0:19</span></figcaption></figure>
@@ -246,7 +261,7 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 <figure class="clip tall"><video controls playsinline preload="none" poster="영상/v074.jpg" style="aspect-ratio:720/1280"><source src="영상/v074.mp4" type="video/mp4"></video><figcaption><span>스펀 8</span><span class="len">0:21</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v075.jpg" style="aspect-ratio:1280/720"><source src="영상/v075.mp4" type="video/mp4"></video><figcaption><span>스펀 9</span><span class="len">0:46</span></figcaption></figure>
 <figure class="flip" data-n="6"><img src="사진/p013.jpg" alt="" loading="lazy" class=on><img src="사진/p018.jpg" alt="" loading="lazy"><img src="사진/p014.jpg" alt="" loading="lazy"><img src="사진/p015.jpg" alt="" loading="lazy"><img src="사진/p016.jpg" alt="" loading="lazy"><img src="사진/p017.jpg" alt="" loading="lazy"><figcaption><span class="cnt">1 / 6</span><span>사진 6장</span></figcaption></figure>
-<h3 class="stop">5) 지우펀</h3>
+<h3 class="stop" id="d3s6">5) 지우펀</h3>
 <p class="info"><b>여기는</b>지우펀은 산비탈에 자리 잡은 옛 금광 마을. 홍등이 걸린 좁은 계단길로 유명하고, 한 애니메이션에 영감을 줬다는 이야기도 있다.</p>
 <p class="todo">잔잔한 노래 깔기 — 곡은 2차 미팅 때 정하기</p>
 <div class="letter"><p>지우펀 가는 길, 주차장에서부터 멀어서 힘드셨죠? 저도 힘들었어요. 근데 어머니, 지금 돌이켜 보면 그 길을 다 같이 천천히 걸어서 더 좋았던 것 같아요. 그렇지 않아요?</p></div>
@@ -257,33 +272,33 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v096.jpg" style="aspect-ratio:1280/720"><source src="영상/v096.mp4" type="video/mp4"></video><figcaption><span>지우펀 5</span><span class="len">0:17</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v097.jpg" style="aspect-ratio:1280/720"><source src="영상/v097.mp4" type="video/mp4"></video><figcaption><span>지우펀 6</span><span class="len">0:12</span></figcaption></figure>
 <figure class="flip" data-n="2"><img src="사진/p032.jpg" alt="" loading="lazy" class=on><img src="사진/p031.jpg" alt="" loading="lazy"><figcaption><span class="cnt">1 / 2</span><span>사진 2장</span></figcaption></figure>
-<h3 class="stop">6) 까르푸</h3>
+<h3 class="stop" id="d3s7">6) 까르푸</h3>
 <div class="letter"><p>지우펀 다녀와서 까르푸 들러 기념품 샀던 거 기억나세요? 대만까지 와서 일본 컵라면 고르고 있고요. 소감 여쭤봤을 때 어머니 영혼 없이 대답하셔서 &quot;영혼 좀 실어 주시죠!&quot; 했잖아요. 다들 얼굴이 많이 피곤해 보였어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v063.jpg" style="aspect-ratio:1280/720"><source src="영상/v063.mp4" type="video/mp4"></video><figcaption><span>까르푸 1</span><span class="len">0:19</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v064.jpg" style="aspect-ratio:1280/720"><source src="영상/v064.mp4" type="video/mp4"></video><figcaption><span>까르푸 2</span><span class="len">0:44</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v062.jpg" style="aspect-ratio:1280/720"><source src="영상/v062.mp4" type="video/mp4"></video><figcaption><span>까르푸 3</span><span class="len">0:30</span></figcaption></figure>
-<h3 class="stop">7) 중고차 반납</h3>
+<h3 class="stop" id="d3s8">7) 중고차 반납</h3>
 <div class="letter"><p>하루 종일 우리 태워 준 차도 반납하고요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v091.jpg" style="aspect-ratio:1280/720"><source src="영상/v091.mp4" type="video/mp4"></video><figcaption><span>차 반납</span><span class="len">0:42</span></figcaption></figure>
-<h3 class="stop">8) 삼겹살 무한리필</h3>
+<h3 class="stop" id="d3s9">8) 삼겹살 무한리필</h3>
 <div class="letter"><p>마지막 만찬이 삼겹살 무한리필이었던 거, 웃기지 않아요? 대만까지 가서 삼겹살집이라니요.</p><p>그리고 어머니, 고백할 게 있어요. 사실 그날 건너편 여자분이 이뻐서 삼겹살 먹는 데 집중을 못 했어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v057.jpg" style="aspect-ratio:1280/720"><source src="영상/v057.mp4" type="video/mp4"></video><figcaption><span>삼겹살 1</span><span class="len">0:37</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v071.jpg" style="aspect-ratio:1280/720"><source src="영상/v071.mp4" type="video/mp4"></video><figcaption><span>삼겹살 2</span><span class="len">0:33</span></figcaption></figure>
 <figure class="flip" data-n="2"><img src="사진/p012.jpg" alt="" loading="lazy" class=on><img src="사진/p011.jpg" alt="" loading="lazy"><figcaption><span class="cnt">1 / 2</span><span>사진 2장</span></figcaption></figure>
 </section>
-<section class="day" id="day4"><header class="dayhead"><span class="dno">4일차</span><span class="ddate">10월 4일 일요일</span><span class="droute">타이베이 → 부산 · 인천</span></header>
-<h3 class="stop">1) 호텔 뷔페 앞 화장실</h3>
+<section class="day" id="day4"><header class="dayhead"><span class="dno">4일차</span><span class="ddate">10월 4일 일요일</span><span class="droute">타이베이 → 부산 · 인천</span><nav class="djump"><a href="#day1">1</a><a href="#day2">2</a><a href="#day3">3</a><a href="#day4" class=on>4</a><a href="#top">처음</a></nav></header><ol class="daytoc"><li><a href="#d4s1">1) 호텔 뷔페 앞 화장실</a></li><li><a href="#d4s2">2) 조식</a></li><li><a href="#d4s3">3) 퇴실</a></li><li><a href="#d4s4">4) 귀국행</a></li><li><a href="#d4s5">5) 이별</a></li><li><a href="#d4s6">6) 출항</a></li><li><a href="#d4s7">7) 인천 귀국</a></li></ol>
+<h3 class="stop" id="d4s1">1) 호텔 뷔페 앞 화장실</h3>
 <div class="letter"><p>마지막 날 아침이에요, 어머니.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v113.jpg" style="aspect-ratio:1280/720"><source src="영상/v113.mp4" type="video/mp4"></video><figcaption><span>뷔페 앞 화장실</span><span class="len">0:15</span></figcaption></figure>
-<h3 class="stop">2) 조식</h3>
+<h3 class="stop" id="d4s2">2) 조식</h3>
 <div class="letter"><p>마지막 조식 때 아버지 그릇 보셨어요? 사흘 사이에 대·중·소로 바뀌어 있더라고요. 그래도 역시 제일 맛있는 건 낫또였죠?</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v109.jpg" style="aspect-ratio:1280/720"><source src="영상/v109.mp4" type="video/mp4"></video><figcaption><span>조식 1</span><span class="len">0:19</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v108.jpg" style="aspect-ratio:1280/720"><source src="영상/v108.mp4" type="video/mp4"></video><figcaption><span>조식 2</span><span class="len">0:32</span></figcaption></figure>
-<h3 class="stop">3) 퇴실</h3>
+<h3 class="stop" id="d4s3">3) 퇴실</h3>
 <div class="letter"><p>호텔 나오면서 &quot;타이베이 안녕, 언제 다시 볼진 모르겠지만&quot; 하고 인사했어요. 비행기로 두 시간 반 떨어진 곳이 이렇게 다를 줄 몰랐어요. 어머니, 집에 가는 발걸음 무거우셨죠?</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v112.jpg" style="aspect-ratio:1280/720"><source src="영상/v112.mp4" type="video/mp4"></video><figcaption><span>퇴실 1</span><span class="len">0:58</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v111.jpg" style="aspect-ratio:1280/720"><source src="영상/v111.mp4" type="video/mp4"></video><figcaption><span>퇴실 2</span><span class="len">0:50</span></figcaption></figure>
-<h3 class="stop">4) 귀국행</h3>
+<h3 class="stop" id="d4s4">4) 귀국행</h3>
 <p class="todo">확인: 인터뷰에 답한 사람(어머니 · &#x27;힘들었던 날 없다&#x27;)이 맞는지</p>
 <div class="letter"><p>공항 가는 길에 제가 가장 재밌었던 날이 언제였냐고 여쭤봤잖아요. 어머니는 둘째 날 아침, 케이크 받았을 때라고 하셨죠. 그럼 가장 힘들었던 날은요? &quot;없어요. 아예 없어.&quot; 그 대답 듣고 저 좀 뭉클했어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v102.jpg" style="aspect-ratio:1280/720"><source src="영상/v102.mp4" type="video/mp4"></video><figcaption><span>귀국행 1</span><span class="len">0:26</span></figcaption></figure>
@@ -292,13 +307,13 @@ video::cue{font:500 17px/1.5 MaruBuri,serif;background:rgba(0,0,0,.62);color:#ff
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v101.jpg" style="aspect-ratio:1280/720"><source src="영상/v101.mp4" type="video/mp4"></video><figcaption><span>귀국행 3</span><span class="len">2:02</span></figcaption></figure>
 <div class="letter"><p>공항에서 서프라이즈 한 번 더 찍은 것도 기억나시죠? 돈 목도리 다시 두르시고는 &quot;여기서 못 헤어나오겠어요&quot; 하셨잖아요. ㅋㅋ</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v103.jpg" style="aspect-ratio:1280/720"><source src="영상/v103.mp4" type="video/mp4"></video><figcaption><span>서프라이즈 재촬영</span><span class="len">0:38</span></figcaption></figure>
-<h3 class="stop">5) 이별</h3>
+<h3 class="stop" id="d4s5">5) 이별</h3>
 <div class="letter"><p>어머니 아버지는 부산행이라 시간이 달랐는데, 저희 때문에 다섯 시간이나 일찍 공항에 나와 주셨잖아요. 남은 돈 쥐여 드리면서 &quot;엄마 아빠 쓰세요&quot; 했던 게 마지막 인사였네요. 들어가시는 뒷모습 보는데 마음이 좀 그랬어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v105.jpg" style="aspect-ratio:1280/720"><source src="영상/v105.mp4" type="video/mp4"></video><figcaption><span>이별 1</span><span class="len">0:28</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v104.jpg" style="aspect-ratio:1280/720"><source src="영상/v104.mp4" type="video/mp4"></video><figcaption><span>이별 2</span><span class="len">1:00</span></figcaption></figure>
-<h3 class="stop">6) 출항</h3>
+<h3 class="stop" id="d4s6">6) 출항</h3>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v110.jpg" style="aspect-ratio:1280/720"><source src="영상/v110.mp4" type="video/mp4"></video><figcaption><span>출항</span><span class="len">0:09</span></figcaption></figure>
-<h3 class="stop">7) 인천 귀국</h3>
+<h3 class="stop" id="d4s7">7) 인천 귀국</h3>
 <div class="letter"><p>그렇게 누나랑 저는 인천으로 돌아왔어요.</p></div>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v107.jpg" style="aspect-ratio:1280/720"><source src="영상/v107.mp4" type="video/mp4"></video><figcaption><span>인천 귀국 1</span><span class="len">0:20</span></figcaption></figure>
 <figure class="clip"><video controls playsinline preload="none" poster="영상/v106.jpg" style="aspect-ratio:1280/720"><source src="영상/v106.mp4" type="video/mp4"></video><figcaption><span>인천 귀국 2</span><span class="len">0:06</span></figcaption></figure>
